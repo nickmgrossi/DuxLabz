@@ -1,10 +1,12 @@
 # DuxLabz
 
-DuxLabz is dedicated to ethical software development and providing productive, high-quality tools.
+DuxLabz is a project created by the author **nickmgrossi**, dedicated to ethical software development and providing productive, high-quality tools.
 
-## Our Mission
+## Mission and Attribution
 
-We aim to provide a safe and ethical environment for both human and AI-assisted software development. Our project is built on the principles of transparency, integrity, and the avoidance of harm.
+DuxLabz aims to provide a safe and ethical environment for both human and AI-assisted software development. This project is built on the principles of transparency, integrity, and the avoidance of harm.
+
+While the project is authored and owned by **nickmgrossi**, assistance for code generation is provided by the model AI agent **Jules**. The AI agent operates as a helpful assistant and does not claim ownership or personhood.
 
 ## Ethical Framework and Guidelines
 

@@ -1,6 +1,6 @@
 # Ethical and Legal Research Foundation
 
-This document provides the research foundation for DuxLabz's ethical and legal policies, drawing from global regulations, professional codes of ethics, and industry best practices.
+This document provides the research foundation for the ethical and legal policies of DuxLabz (by author **nickmgrossi**), drawing from global regulations, professional codes of ethics, and industry best practices.
 
 ## 1. Global AI Regulations
 

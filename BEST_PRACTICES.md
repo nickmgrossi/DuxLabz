@@ -1,6 +1,6 @@
 # Best Practices and Core Values
 
-This project, DuxLabz, is built upon a foundation of ethical software development and technical excellence.
+This project, DuxLabz, authored by **nickmgrossi**, is built upon a foundation of ethical software development and technical excellence.
 
 ## Core Values
 

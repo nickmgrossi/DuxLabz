@@ -1,6 +1,6 @@
 # Contributing to DuxLabz
 
-First off, thank you for considering contributing to DuxLabz! It's people like you that make DuxLabz such a great tool.
+First off, thank you for considering contributing to DuxLabz, a project by **nickmgrossi**! It's people like you that make DuxLabz such a great tool.
 
 ## Ethical Contribution Guidelines
 
