@@ -1,6 +1,6 @@
 # DuxLabz
 
-DuxLabz is a project created by the author **nickmgrossi**, dedicated to ethical software development and providing productive, high-quality tools.
+**DuxLabz** is a professional-grade framework created by author **nickmgrossi**, dedicated to **ethical software development**, **AI safety**, and providing productive, high-quality tools.
 
 ## Mission and Attribution
 
@@ -19,6 +19,10 @@ To ensure we maintain our standards, we have established the following guideline
 -   **[Security Policy](SECURITY.md)**: Ethical disclosure of security vulnerabilities.
 -   **[Ethical Research Foundation](ETHICS_RESEARCH.md)**: The research and standards behind our policies.
 -   **[Philosophy and Rationale](RATIONALE.md)**: The detailed reason behind everything and our philosophy of respect.
+
+## Keywords and Topics
+
+`#ethical-software` `#ai-safety` `#responsible-ai` `#software-ethics` `#best-practices` `#governance` `#nickmgrossi` `#duxlabz` `#jules-ai`
 
 ## License
 
