@@ -18,6 +18,7 @@ To ensure we maintain our standards, we have established the following guideline
 -   **[Best Practices and Core Values](BEST_PRACTICES.md)**: Detailed technical and ethical standards.
 -   **[Security Policy](SECURITY.md)**: Ethical disclosure of security vulnerabilities.
 -   **[Ethical Research Foundation](ETHICS_RESEARCH.md)**: The research and standards behind our policies.
+-   **[Philosophy and Rationale](RATIONALE.md)**: The detailed reason behind everything and our philosophy of respect.
 
 ## License
 
